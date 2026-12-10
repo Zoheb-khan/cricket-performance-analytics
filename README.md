@@ -48,7 +48,3 @@ The Cricket Performance Analytics Dashboard:
 - "matches_raw.csv" – Raw match dataset.
 - "player_match_stats_raw.csv" – Raw player match statistics.
 - "Dashboard screenshot" – Visual representation of the dashboard.
-
-## Author
-MSc Business Analytics and Data Science  
-EU Business School, Munich
