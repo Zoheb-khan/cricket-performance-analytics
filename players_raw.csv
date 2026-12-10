@@ -1,0 +1,491 @@
+player_id,player_name,team_name,role,batting_style,bowling_style,age,nationality,debut_year,is_captain
+1201,Rizwan Anderson,London Lions,Wicketkeeper,Left-hand bat,None,39.0,Afghanistan,2018,True
+1016,Arjun Silva,Mumbai Falcons,Bowler,Right-hand bat,Right-arm fast,22.0,England,2021,False
+1229,Kai Patel,London Lions,Bowler,Right-hand bat,Legbreak,33.0,Afghanistan,2025,False
+1162,Leo Reddy,Durban Sharks,Wicketkeeper,Left-hand bat,None,35.0,Sri Lanka,2009,False
+1033,Ishaan Malhotra,Mumbai Falcons,All-rounder,Right-hand bat,Legbreak,20.0,South Africa,2013,False
+1204,Arjun Smith,London Lions,Bowler,Left-hand bat,Right-arm fast,20.0,Australia,2024,False
+1216,Samuel Jayawardene,London Lions,Batter,Right-hand bat,None,37.0,New Zealand,2012,False
+1191,Ethan Kumar,Durban Sharks,Batter,Right-hand bat,None,26.0,Pakistan,2018,False
+1223,Elias Patel,London Lions,Batter,Right-hand bat,None,32.0,Sri Lanka,2008,False
+1007,Aiden Patel,Mumbai Falcons,Wicketkeeper,Left-hand bat,None,38.0,Afghanistan,2019,False
+1025,Leo Anderson,Mumbai Falcons,All-rounder,Left-hand bat,Left-arm orthodox,21.0,South Africa,2015,False
+1167,Kabir Khan,Durban Sharks,All-rounder,Right-hand bat,Right-arm fast,29.0,South Africa,2026,False
+1161,Vihaan Hussain,Durban Sharks,Bowler,Left-hand bat,Right-arm medium,24.0,Bangladesh,2022,True
+1225,Daniel de Villiers,London Lions,Batter,Right-hand bat,None,38.0,Sri Lanka,2012,False
+1250,Rohan Nair, Mumbai Falcons ,Wicketkeeper,Left-hand bat,None,32.0,South Africa,2017,False
+1115,Lucas Ahmed,Sydney Comets,Bowler,Right-hand bat,Legbreak,26.0,England,2010,False
+1267,Samuel Hall,Cape Town Kings,Bowler,Right-hand bat,Left-arm fast,28.0,Sri Lanka,2019,False
+1415,Vihaan Reddy,Karachi Warriors,All-rounder,Left-hand bat,Right-arm fast,18.0,Australia,2013,False
+1202,Daniel Khan,London Lions,All-rounder,Left-hand bat,Offbreak,20.0,Bangladesh,2022,False
+1078,Kabir Silva,Chennai Strikers,Bowler,Left-hand bat,Legbreak,33.0,India,2019,False
+1299,Vihaan de Villiers,Manchester Hawks,Bowler,Right-hand bat,Offbreak,31.0,England,2009,False
+1306,Noah Khan,Manchester Hawks,Bowler,Left-hand bat,Right-arm fast,28.0,South Africa,2008,False
+1403,Ishaan Rahman,Karachi Warriors,Bowler,Right-hand bat,Left-arm orthodox,27.0,India,2022,False
+1105,Arjun Lewis,Sydney Comets,Batter,Left-hand bat,None,22.0,,2011,False
+1027,Arjun Iyer,Mumbai Falcons,Batter,Right-hand bat,None,19.0,Sri Lanka,2010,False
+1294,Oliver Perera,Manchester Hawks,All-rounder,Left-hand bat,Left-arm fast,35.0,Pakistan,2012,False
+1260,Daniel de Villiers,Cape Town Kings,Batter,Right-hand bat,None,29.0,West Indies,2017,False
+1375,Aiden Nair,Bengaluru Blazers,All-rounder,Left-hand bat,Right-arm medium,29.0,Australia,2026,False
+1065,Hamza Joshi,Chennai Strikers,Bowler,Right-hand bat,Right-arm fast,31.0,Afghanistan,2018,False
+1054,Noah Rahman,Chennai Strikers,All-rounder,Left-hand bat,Right-arm fast,31.0,South Africa,2016,False
+1419,Ishaan Sharma,Karachi Warriors,Bowler,Right-hand bat,,33.0,Australia,2012,False
+1456,Daniel Brown,Colombo Royals,All-rounder,Left-hand bat,Offbreak,26.0,South Africa,2010,False
+1396,Aiden Taylor,Bengaluru Blazers,Bowler,Right-hand bat,Legbreak,33.0,West Indies,2013,False
+1111,Nikhil Malhotra,Sydney Comets,Batter,Right-hand bat,None,24.0,South Africa,2016,False
+1427,Kabir Silva,Karachi Warriors,All-rounder,Left-hand bat,Offbreak,24.0,West Indies,2024,False
+1313,Imran Khan,Manchester Hawks,Batter,Right-hand bat,None,28.0,West Indies,2022,False
+1459,Aditya Singh,Colombo Royals,Bowler,Left-hand bat,Right-arm fast,37.0,India,2014,False
+1447,Daniel Patel,Colombo Royals,All-rounder,Left-hand bat,Right-arm medium,18.0,Sri Lanka,2014,False
+1174,Sameer Hall,Durban Sharks,Batter,Left-hand bat,None,21.0,Australia,2025,False
+1353,Vihaan Patel,Delhi Titans,All-rounder,Left-hand bat,Offbreak,30.0,New Zealand,2025,False
+1004,Aarav Kumar,Mumbai Falcons,Batter,Right-hand bat,None,31.0,Sri Lanka,2016,False
+1287,Ethan Taylor,Manchester Hawks,Batter,Left-hand bat,None,19.0,England,2024,False
+1289,Kai de Villiers,Manchester Hawks,Wicketkeeper,Left-hand bat,None,35.0,Sri Lanka,2016,False
+1098,Nathan Martin,Sydney Comets,Batter,Right-hand bat,None,33.0,Bangladesh,2022,False
+1363,Nikhil Joshi,Bengaluru Blazers,Batter,Right-hand bat,None,20.0,Australia,2016,False
+1149,Oliver Hall,Melbourne Rangers,Batter,Left-hand bat,None,39.0,England,2011,False
+1185,Farhan Mehta,Durban Sharks,Batter,Left-hand bat,None,31.0,Bangladesh,2018,False
+1095,Nikhil Ali,Sydney Comets,All-rounder,Left-hand bat,Legbreak,28.0,India,2023,False
+1315,Dev Clark,Manchester Hawks,All-rounder,Left-hand bat,Left-arm orthodox,32.0,Afghanistan,2009,False
+1021,Aarav Hall,Mumbai Falcons,Bowler,Left-hand bat,,33.0,India,2011,False
+1092,Kai Hussain,Sydney Comets,Wicketkeeper,Right-hand bat,None,31.0,England,2024,False
+1473,Lucas Singh,Colombo Royals,Bowler,Right-hand bat,Legbreak,25.0,South Africa,2016,False
+1143,Kian Iyer,Melbourne Rangers,Bowler,Left-hand bat,Legbreak,38.0,Pakistan,2022,False
+1138,Aiden Brown,Melbourne Rangers,All-rounder,Left-hand bat,,35.0,India,2010,False
+1181,Yusuf Iyer,Durban Sharks,Bowler,Right-hand bat,Left-arm fast,29.0,,2019,False
+1035,Aiden Nair,Mumbai Falcons,Batter,Left-hand bat,None,27.0,New Zealand,2025,False
+1365,Hamza Anderson,Bengaluru Blazers,Batter,Left-hand bat,None,26.0,Australia,2012,False
+1414,Rahul Walker,Karachi Warriors,All-rounder,Right-hand bat,Right-arm medium,36.0,Bangladesh,2018,False
+1036,Kian Mehta,Mumbai Falcons,All-rounder,Left-hand bat,Left-arm orthodox,24.0,India,2026,False
+1453,Nathan Hussain,Colombo Royals,All-rounder,Left-hand bat,Legbreak,32.0,Australia,2026,False
+1099,Omar Iyer,Sydney Comets,All-rounder,Left-hand bat,Right-arm fast,25.0,Pakistan,2026,False
+1354,Aarav Hussain,Delhi Titans,Bowler,Right-hand bat,Offbreak,20.0,Bangladesh,2021,False
+1301,Karan Hall,Manchester Hawks,Batter,Right-hand bat,None,28.0,Pakistan,2022,False
+1380,Imran Hall,Bengaluru Blazers,Bowler,Right-hand bat,Right-arm medium,21.0,South Africa,2019,False
+1413,Ethan Taylor,Karachi Warriors,All-rounder,Right-hand bat,Left-arm orthodox,33.0,Pakistan,2018,False
+1023,Rizwan Perera,Mumbai Falcons,Batter,Right-hand bat,None,35.0,England,2012,False
+1286,Rohan Mehta,Manchester Hawks,Bowler,Right-hand bat,Offbreak,32.0,Sri Lanka,2021,False
+1060,Elias Hall,Chennai Strikers,All-rounder,Right-hand bat,Right-arm medium,30.0,Afghanistan,2014,False
+1278,Rahul Smith,Cape Town Kings,Bowler,Right-hand bat,Right-arm medium,24.0,Afghanistan,2024,False
+1140,Hamza Jayawardene,Melbourne Rangers,Bowler,Right-hand bat,Offbreak,19.0,Sri Lanka,2009,False
+1273,Ethan Walker,Cape Town Kings,Wicketkeeper,Left-hand bat,None,19.0,India,2017,False
+1358,Ryan de Villiers,Delhi Titans,Batter,Right-hand bat,None,27.0,,2026,False
+1163,Rohan Silva,Durban Sharks,Bowler,Left-hand bat,Left-arm fast,20.0,South Africa,2008,False
+1128,Kian Martin,Melbourne Rangers,Bowler,Left-hand bat,Right-arm fast,34.0,Pakistan,2021,False
+1356,Karan Martin,Delhi Titans,Batter,Left-hand bat,None,19.0,Australia,2016,False
+1117,Ryan Nair,Sydney Comets,All-rounder,Left-hand bat,,32.0,Australia,2009,False
+1454,Dev Ahmed,Colombo Royals,Batter,Left-hand bat,None,20.0,Afghanistan,2026,False
+1123,Aditya Brown,Melbourne Rangers,Batter,Left-hand bat,None,28.0,Australia,2020,False
+1474,Arjun Kumar,Colombo Royals,Bowler,Right-hand bat,Offbreak,36.0,,2019,False
+1151,Omar Brown,Melbourne Rangers,All-rounder,Left-hand bat,Right-arm fast,23.0,South Africa,2012,False
+1393,Jacob Silva,Bengaluru Blazers,Bowler,Left-hand bat,Right-arm medium,37.0,England,2017,False
+1389,Elias Wilson,Bengaluru Blazers,Bowler,Right-hand bat,Left-arm fast,37.0,South Africa,2022,False
+1352,Ryan Anderson,Delhi Titans,Batter,Right-hand bat,None,25.0,Pakistan,2010,False
+1292,Karan Ali,Manchester Hawks,Batter,Left-hand bat,None,30.0,Sri Lanka,2012,False
+1330,Aiden Fernando,Delhi Titans,Wicketkeeper,Left-hand bat,None,31.0,New Zealand,2012,False
+1270,Omar Wilson,Cape Town Kings,Batter,Left-hand bat,None,25.0,England,2018,False
+1069,Karan Mehta,Chennai Strikers,Bowler,Left-hand bat,Offbreak,33.0,New Zealand,2015,False
+1233,Amir Rahman,London Lions,Bowler,Right-hand bat,Right-arm medium,29.0,Australia,2019,False
+1089,Oliver Patel,Sydney Comets,Bowler,Right-hand bat,Offbreak,21.0,Pakistan,2011,False
+1379,Yusuf Walker,Bengaluru Blazers,Bowler,,Legbreak,35.0,West Indies,2021,False
+1228,Mason Joshi,London Lions,Bowler,Right-hand bat,,,South Africa,2021,False
+1417,Aditya Ahmed,Karachi Warriors,All-rounder,Left-hand bat,Right-arm medium,26.0,Australia,2019,False
+1160,Kian Jayawardene,Melbourne Rangers,Bowler,Left-hand bat,Offbreak,38.0,Australia,2023,False
+1125,Mateo Kumar,Melbourne Rangers,Bowler,,Left-arm orthodox,24.0,Pakistan,2025,False
+1347,Kian Sharma,Delhi Titans,Batter,Right-hand bat,None,34.0,Bangladesh,2019,False
+1210,Omar Nair,London Lions,Bowler,Right-hand bat,Left-arm orthodox,28.0,Australia,2026,False
+1300,Ryan Fernando,Manchester Hawks,Wicketkeeper,Left-hand bat,None,23.0,Pakistan,2009,False
+1314,Ethan Hussain,Manchester Hawks,Batter,,None,20.0,West Indies,2022,False
+1340,Ethan Smith,Delhi Titans,All-rounder,Left-hand bat,Right-arm medium,31.0,India,2026,False
+1400,Omar Malhotra,Bengaluru Blazers,Bowler,Left-hand bat,Left-arm fast,25.0,West Indies,2017,False
+1131,Hamza Perera,Melbourne Rangers,All-rounder,Left-hand bat,,22.0,Bangladesh,2025,False
+1467,Jacob Mehta,Colombo Royals,All-rounder,Right-hand bat,Left-arm fast,26.0,Pakistan,2022,False
+1196,Nikhil Anderson,Durban Sharks,Batter,Left-hand bat,None,20.0,New Zealand,2011,False
+1005,Samuel Reddy,Mumbai Falcons,Batter,Right-hand bat,None,30.0,Australia,2019,False
+1155,Amir Lewis,Melbourne Rangers,All-rounder,Right-hand bat,Right-arm fast,32.0,Sri Lanka,2016,False
+1047,Zayan Joshi,Chennai Strikers,All-rounder,Right-hand bat,Left-arm fast,28.0,South Africa,2016,False
+1406,Arjun Walker,Karachi Warriors,All-rounder,Left-hand bat,Left-arm fast,35.0,Pakistan,2025,False
+1478,Lucas Hall,Colombo Royals,Batter,Right-hand bat,None,18.0,West Indies,2023,False
+1206,Yusuf Clark,London Lions,Batter,Right-hand bat,None,19.0,Bangladesh,2011,False
+1271,Daniel Mehta,Cape Town Kings,Wicketkeeper,Right-hand bat,None,33.0,West Indies,2022,False
+1324,Nikhil Kumar,Delhi Titans,All-rounder,Right-hand bat,Left-arm orthodox,25.0,South Africa,2010,False
+1106,Omar Martin,Sydney Comets,All-rounder,Left-hand bat,Legbreak,32.0,Sri Lanka,2013,False
+1307,Mason Anderson,Manchester Hawks,Batter,Left-hand bat,None,28.0,Pakistan,2026,False
+1148,Arjun de Villiers,Melbourne Rangers,Batter,Left-hand bat,None,27.0,South Africa,2019,False
+1313,Imran Khan,Manchester Hawks,Batter,Right-hand bat,None,28.0,West Indies,2022,False
+1205,Rahul Fernando,London Lions,Bowler,Right-hand bat,Legbreak,32.0,Afghanistan,2014,False
+1395,Noah Smith,Bengaluru Blazers,Batter,Right-hand bat,None,34.0,New Zealand,2021,False
+1405,Nikhil Ahmed,Karachi Warriors,All-rounder,Left-hand bat,Offbreak,23.0,Afghanistan,2012,False
+1448,Hamza Rahman,Colombo Royals,Batter,Right-hand bat,None,32.0,Sri Lanka,2026,False
+1152,Farhan Clark,Melbourne Rangers,All-rounder,Left-hand bat,Right-arm medium,23.0,Pakistan,2023,False
+1276,Rahul Mehta,Cape Town Kings,Batter,Left-hand bat,None,35.0,Pakistan,2010,False
+1284,Manav Walker,Manchester Hawks,Wicketkeeper,Right-hand bat,None,19.0,Afghanistan,2023,False
+1420,Mateo Sharma,Karachi Warriors,Bowler,Right-hand bat,Legbreak,28.0,Australia,2021,False
+1064,Aiden Ali,Chennai Strikers,Batter,Right-hand bat,None,37.0,Afghanistan,2017,False
+1230,Sameer Walker,London Lions,Batter,Right-hand bat,None,22.0,Pakistan,2021,False
+1132,Rahul Kumar,Melbourne Rangers,Bowler,Left-hand bat,Right-arm medium,32.0,Sri Lanka,2014,False
+1441,Karan Singh,Colombo Royals,Bowler,Left-hand bat,Left-arm orthodox,23.0,Pakistan,2011,True
+1227,Kabir Nair,London Lions,Bowler,Right-hand bat,Right-arm fast,22.0,West Indies,2024,False
+1121,Aditya Martin,Melbourne Rangers,Bowler,Left-hand bat,Left-arm orthodox,31.0,Sri Lanka,2018,True
+1282,Hamza Martin,Manchester Hawks,Bowler,Right-hand bat,,29.0,Sri Lanka,2011,False
+1086,Kian Iyer,Sydney Comets,All-rounder,Right-hand bat,Legbreak,33.0,Australia,2026,False
+1032,Noah Nair,Mumbai Falcons,Batter,Left-hand bat,None,25.0,Australia,2022,False
+1107,Amir Silva,Sydney Comets,Wicketkeeper,Left-hand bat,None,21.0,Australia,2020,False
+1397,Omar Khan,Bengaluru Blazers,Bowler,Right-hand bat,Left-arm orthodox,28.0,Bangladesh,2009,False
+1256,Yusuf Clark,Cape Town Kings,Batter,Left-hand bat,None,31.0,,2010,False
+1045,Hamza Hall,Chennai Strikers,Bowler,Right-hand bat,Legbreak,39.0,West Indies,2017,False
+1063,Nathan Brown,Chennai Strikers,Bowler,Left-hand bat,Offbreak,27.0,West Indies,2012,False
+1477,Rizwan Lewis,Colombo Royals,Bowler,Left-hand bat,Left-arm fast,23.0,Bangladesh,2009,False
+1293,Omar Hussain,Manchester Hawks,Batter,Right-hand bat,None,29.0,Bangladesh,2016,False
+1455,Dev Iyer,Colombo Royals,Batter,Left-hand bat,None,26.0,Sri Lanka,2020,False
+1312,Leo Patel,Manchester Hawks,Bowler,Right-hand bat,Legbreak,19.0,West Indies,2024,False
+1173,Zayan Hall,Durban Sharks,Batter,Left-hand bat,None,30.0,Afghanistan,2024,False
+1351,Oliver Hall,Delhi Titans,Bowler,Left-hand bat,Left-arm fast,29.0,Pakistan,2020,False
+1295,Manav Iyer,Manchester Hawks,Batter,,None,19.0,West Indies,2015,False
+1399,Rizwan Taylor,Bengaluru Blazers,All-rounder,Left-hand bat,Left-arm orthodox,33.0,England,2010,False
+1446,Farhan Malhotra,Colombo Royals,Batter,Left-hand bat,None,20.0,Bangladesh,2017,False
+1387,Samuel Ahmed,Bengaluru Blazers,Batter,,None,39.0,England,2015,False
+1322,Kai Ali,Delhi Titans,Wicketkeeper,Left-hand bat,None,35.0,New Zealand,2015,False
+1404,Aditya Anderson,Karachi Warriors,Batter,Right-hand bat,None,25.0,,2026,False
+1200,Noah Hall,Durban Sharks,Batter,Right-hand bat,None,38.0,Australia,2013,False
+1264,Ethan Kumar,Cape Town Kings,Batter,Left-hand bat,None,37.0,India,2023,False
+1153,Omar Rahman,Melbourne Rangers,Wicketkeeper,Left-hand bat,None,21.0,Bangladesh,2010,False
+1470,Farhan Iyer,Colombo Royals,Bowler,Right-hand bat,Offbreak,30.0,Sri Lanka,2023,False
+1371,Rizwan Hall,Bengaluru Blazers,Bowler,Right-hand bat,Left-arm fast,32.0,Australia,2012,False
+1334,Leo Patel,Delhi Titans,Wicketkeeper,Right-hand bat,None,19.0,Pakistan,2020,False
+1409,Daniel Perera,Karachi Warriors,Batter,Right-hand bat,None,39.0,New Zealand,2023,False
+1049,Dev Ahmed,Chennai Strikers,Batter,Left-hand bat,None,23.0,Bangladesh,2025,False
+1029,Yusuf Fernando,Mumbai Falcons,Batter,Left-hand bat,None,24.0,Australia,2011,False
+1186,Hamza Rahman,Durban Sharks,Batter,Left-hand bat,None,36.0,Afghanistan,2010,False
+1175,Elias Anderson,Durban Sharks,All-rounder,Right-hand bat,Left-arm fast,31.0,,2022,False
+1450,Imran Smith,Colombo Royals,Batter,Right-hand bat,None,28.0,India,2020,False
+1346,Arjun Kumar,Delhi Titans,Wicketkeeper,Right-hand bat,None,,England,2015,False
+1183,Zayan Sharma,Durban Sharks,Batter,Right-hand bat,None,26.0,Pakistan,2018,False
+1401,Kai Walker,Karachi Warriors,Batter,Left-hand bat,None,35.0,West Indies,2011,True
+1129,Mason Anderson,Melbourne Rangers,All-rounder,Right-hand bat,Left-arm orthodox,30.0,South Africa,2024,False
+1234,Ishaan Kumar,London Lions,Batter,Left-hand bat,None,22.0,India,2019,False
+1072,Farhan Lewis,Chennai Strikers,Bowler,Left-hand bat,Left-arm orthodox,32.0,Afghanistan,2024,False
+1030,Elias Taylor,Mumbai Falcons,All-rounder,Left-hand bat,Right-arm medium,19.0,Australia,2009,False
+1280,Sameer Khan,Cape Town Kings,Bowler,Left-hand bat,Legbreak,37.0,,2013,False
+1203,Manav Malhotra,London Lions,Bowler,Left-hand bat,Right-arm medium,34.0,Australia,2017,False
+1051,Rahul Khan,Chennai Strikers,All-rounder,Left-hand bat,Legbreak,22.0,India,2017,False
+1159,Imran Khan,Melbourne Rangers,Batter,Left-hand bat,None,32.0,Sri Lanka,2025,False
+1142,Liam Singh,Melbourne Rangers,Bowler,Right-hand bat,Left-arm fast,37.0,New Zealand,2015,False
+1342,Kian Mehta,Delhi Titans,All-rounder,Left-hand bat,Right-arm medium,25.0,New Zealand,2026,False
+1062,Samuel Hall,Chennai Strikers,Wicketkeeper,Left-hand bat,None,39.0,Australia,2017,False
+1110,Mateo de Villiers,Sydney Comets,All-rounder,Left-hand bat,Left-arm orthodox,27.0,Afghanistan,2021,False
+1189,Jacob Taylor,Durban Sharks,All-rounder,Right-hand bat,Right-arm fast,27.0,Afghanistan,2023,False
+1361,Sahil Wilson,Bengaluru Blazers,Bowler,Left-hand bat,Legbreak,18.0,Pakistan,2022,True
+1367,Sahil Hall,Bengaluru Blazers,Bowler,Left-hand bat,Right-arm fast,30.0,India,2017,False
+1070,Aarav Jayawardene,Chennai Strikers,Batter,Right-hand bat,None,31.0,South Africa,2013,False
+1288,Daniel Ali,Manchester Hawks,Batter,Left-hand bat,None,34.0,New Zealand,2018,False
+1303,Rohan Brown,Manchester Hawks,Batter,Right-hand bat,None,32.0,Pakistan,2013,False
+1311,Yusuf Kumar,Manchester Hawks,Bowler,Right-hand bat,Legbreak,25.0,Afghanistan,2010,False
+1465,Samuel Reddy,Colombo Royals,Batter,Right-hand bat,None,32.0,India,2013,False
+1374,Ryan Brown,Bengaluru Blazers,Bowler,Left-hand bat,Left-arm fast,38.0,Bangladesh,2026,False
+1235,Noah Perera,London Lions,Bowler,Left-hand bat,Offbreak,33.0,England,2012,False
+1213,Sameer Smith,London Lions,Bowler,Right-hand bat,Left-arm orthodox,29.0,Pakistan,2013,False
+1464,Reyansh Sharma,Colombo Royals,Bowler,Right-hand bat,Right-arm medium,24.0,,2012,False
+1348,Nikhil de Villiers,Delhi Titans,Batter,Left-hand bat,None,39.0,Bangladesh,2008,False
+1215,Omar Silva,London Lions,Batter,Right-hand bat,None,34.0,West Indies,2024,False
+1366,Elias Anderson,Bengaluru Blazers,Batter,Left-hand bat,None,21.0,India,2010,False
+1325,Vihaan Anderson,Delhi Titans,Batter,Right-hand bat,None,25.0,India,2020,False
+1332,Kai de Villiers,Delhi Titans,All-rounder,Right-hand bat,Left-arm fast,35.0,New Zealand,2021,False
+1409,Daniel Perera,Karachi Warriors,Batter,Right-hand bat,None,39.0,New Zealand,2023,False
+1391,Noah Smith,Bengaluru Blazers,Bowler,Left-hand bat,Legbreak,24.0,Bangladesh,2011,False
+1006,Amir Fernando,Mumbai Falcons,All-rounder,Right-hand bat,Legbreak,32.0,West Indies,2011,False
+1103,Manav Kumar,Sydney Comets,Batter,Left-hand bat,None,21.0,South Africa,2017,False
+1096,Rizwan Mehta,Sydney Comets,All-rounder,Left-hand bat,Left-arm fast,26.0,Sri Lanka,2016,False
+1302,Imran Clark,Manchester Hawks,Wicketkeeper,Left-hand bat,None,22.0,West Indies,2022,False
+1310,Dev Martin,Manchester Hawks,Bowler,Right-hand bat,Left-arm fast,32.0,Afghanistan,2019,False
+1421,Reyansh Iyer,Karachi Warriors,All-rounder,Left-hand bat,Left-arm orthodox,20.0,Australia,2011,False
+1244,Nikhil Taylor,Cape Town Kings,All-rounder,Left-hand bat,Right-arm medium,38.0,India,2010,False
+1079,Aiden Silva,Chennai Strikers,Batter,Left-hand bat,None,35.0,West Indies,2015,False
+1277,Rahul Nair,Cape Town Kings,Bowler,Right-hand bat,Left-arm orthodox,22.0,Australia,2020,False
+1188,Rizwan Hall,Durban Sharks,Bowler,Left-hand bat,Left-arm orthodox,31.0,Pakistan,2014,False
+1184,Kian Walker,Durban Sharks,Bowler,Left-hand bat,,-4.0,England,2008,False
+1192,Rizwan Rahman,Durban Sharks,Batter,Left-hand bat,None,23.0,England,2020,False
+1008,Reyansh Malhotra,Mumbai Falcons,Bowler,Right-hand bat,Offbreak,27.0,Australia,2015,False
+1335,Vihaan Silva,Delhi Titans,All-rounder,Right-hand bat,Legbreak,24.0,Afghanistan,2025,False
+1237,Hamza Clark,London Lions,All-rounder,Left-hand bat,Right-arm medium,35.0,Bangladesh,2016,False
+1084,Aditya Martin,Sydney Comets,Batter,Right-hand bat,None,35.0,India,2019,False
+1252,Aditya Fernando,Cape Town Kings,All-rounder,Left-hand bat,Left-arm orthodox,39.0,Sri Lanka,2010,False
+1214,Samuel Kumar,London Lions,Wicketkeeper,Left-hand bat,None,24.0,South Africa,2012,False
+1326,Ethan Kumar,Delhi Titans,Bowler,Right-hand bat,Legbreak,22.0,West Indies,2017,False
+1093,Zayan Hall,Sydney Comets,Wicketkeeper,Left-hand bat,None,32.0,New Zealand,2026,False
+1343,Rahul Ahmed,Delhi Titans,All-rounder,Left-hand bat,Left-arm orthodox,26.0,Bangladesh,2023,False
+1236,Kai Malhotra,London Lions,Batter,Left-hand bat,None,24.0,India,2014,False
+1147,Omar Hussain,Melbourne Rangers,Bowler,Left-hand bat,Legbreak,18.0,,2016,False
+1339,Amir Smith,Delhi Titans,Bowler,Left-hand bat,Right-arm medium,32.0,Australia,2023,False
+1120,Noah Martin,Sydney Comets,Batter,Left-hand bat,None,26.0,England,2026,False
+1246,Reyansh Iyer,Cape Town Kings,Batter,Left-hand bat,None,29.0,New Zealand,2026,False
+1066,Ethan Clark,Chennai Strikers,Bowler,Left-hand bat,Left-arm orthodox,23.0,Australia,2017,False
+1377,Reyansh Perera,Bengaluru Blazers,All-rounder,Left-hand bat,Offbreak,39.0,Bangladesh,2012,False
+1248,Dev Clark,Cape Town Kings,All-rounder,Left-hand bat,Legbreak,30.0,Sri Lanka,2016,False
+1133,Mason Walker,Melbourne Rangers,Wicketkeeper,Left-hand bat,None,25.0,New Zealand,2009,False
+1471,Jacob de Villiers,Colombo Royals,Bowler,Left-hand bat,Left-arm orthodox,30.0,Pakistan,2013,False
+1130,Reyansh Nair,Melbourne Rangers,All-rounder,Left-hand bat,Left-arm fast,28.0,West Indies,2016,False
+1329,Noah Ahmed,Delhi Titans,Bowler,Left-hand bat,Legbreak,35.0,Bangladesh,2009,False
+1082,Elias Khan,Sydney Comets,All-rounder,Left-hand bat,Right-arm fast,23.0,India,2016,False
+1144,Aarav Jayawardene,Melbourne Rangers,Batter,Left-hand bat,None,27.0,West Indies,2013,False
+1262,Liam Walker,Cape Town Kings,Batter,Right-hand bat,None,23.0,Afghanistan,2018,False
+1217,Nikhil Fernando,London Lions,Batter,Right-hand bat,None,32.0,India,2021,False
+1328,Farhan Iyer,Delhi Titans,Wicketkeeper,Left-hand bat,None,27.0,Pakistan,2009,False
+1231,Jacob Iyer,London Lions,Batter,Left-hand bat,None,23.0,Australia,2024,False
+1165,Ethan Walker,Durban Sharks,All-rounder,Right-hand bat,Legbreak,25.0,Sri Lanka,2012,False
+1018,Rohan Ali,Mumbai Falcons,All-rounder,Left-hand bat,Right-arm fast,38.0,Sri Lanka,2011,False
+1211,Hamza Ahmed,London Lions,All-rounder,Left-hand bat,Right-arm medium,22.0,Afghanistan,2010,False
+1044,Reyansh Jayawardene,Chennai Strikers,Wicketkeeper,Right-hand bat,None,29.0,Pakistan,2013,False
+1460,Kian Patel,Colombo Royals,All-rounder,Right-hand bat,Right-arm medium,29.0,New Zealand,2024,False
+1291,Rizwan Brown,Manchester Hawks,All-rounder,,Offbreak,29.0,West Indies,2016,False
+1411,Ryan Clark,Karachi Warriors,Bowler,Left-hand bat,Right-arm fast,29.0,Bangladesh,2023,False
+1197,Manav Wilson,Durban Sharks,Batter,Right-hand bat,None,30.0,Pakistan,2018,False
+1050,Aarav Reddy,Chennai Strikers,All-rounder,Right-hand bat,Legbreak,22.0,West Indies,2009,False
+1350,Kabir Clark,Delhi Titans,Bowler,Left-hand bat,Right-arm medium,23.0,Australia,2011,False
+1109,Rohan Lewis,Sydney Comets,Wicketkeeper,Left-hand bat,None,37.0,Afghanistan,2015,False
+1360,Arjun Reddy,Delhi Titans,Bowler,Left-hand bat,Right-arm medium,25.0,Australia,2018,False
+1438,Farhan Clark,Karachi Warriors,Bowler,Left-hand bat,Right-arm medium,23.0,Sri Lanka,2012,False
+1253,Hamza Silva,Cape Town Kings,Bowler,Right-hand bat,Right-arm medium,38.0,England,2019,False
+1442,Rohan Iyer,Colombo Royals,All-rounder,Right-hand bat,Offbreak,19.0,India,2015,False
+1232,Reyansh Clark,London Lions,Wicketkeeper,Right-hand bat,None,30.0,Bangladesh,2009,False
+1010,Zayan Hussain,Mumbai Falcons,Batter,Right-hand bat,None,37.0,England,2025,False
+1257,Daniel Ahmed,Cape Town Kings,Batter,Right-hand bat,None,32.0,Bangladesh,2024,False
+1152,Farhan Clark,Melbourne Rangers,All-rounder,Left-hand bat,Right-arm medium,23.0,Pakistan,2023,False
+1219,Yusuf Jayawardene,London Lions,Batter,Right-hand bat,None,29.0,Afghanistan,2022,False
+1436,Elias Reddy,Karachi Warriors,Batter,Left-hand bat,None,37.0,Afghanistan,2009,False
+1168,Noah Nair,Durban Sharks,Batter,Right-hand bat,None,22.0,New Zealand,2024,False
+1318,Reyansh de Villiers,Manchester Hawks,Wicketkeeper,Left-hand bat,None,19.0,Pakistan,2021,False
+1170,Sameer Iyer,Durban Sharks,Batter,,None,39.0,West Indies,2017,False
+1058,Samuel Sharma,Chennai Strikers,All-rounder,Right-hand bat,Legbreak,26.0,England,2026,False
+1433,Ryan Patel,Karachi Warriors,All-rounder,Right-hand bat,Left-arm orthodox,26.0,Australia,2017,False
+1243,Elias Singh,Cape Town Kings,Bowler,Left-hand bat,Offbreak,29.0,Bangladesh,2009,False
+1137,Samuel Hall,Melbourne Rangers,Bowler,Left-hand bat,Right-arm medium,,Australia,2018,False
+1116,Hamza Hall,Sydney Comets,Batter,Left-hand bat,None,32.0,Australia,2022,False
+1158,Dev Malhotra,Melbourne Rangers,Bowler,Right-hand bat,Right-arm fast,27.0,Bangladesh,2011,False
+1316,Hamza Rahman,Manchester Hawks,Bowler,Right-hand bat,Offbreak,30.0,Pakistan,2008,False
+1285,Nikhil Kumar,Manchester Hawks,Batter,Left-hand bat,None,22.0,South Africa,2009,False
+1386,Mateo Brown,Bengaluru Blazers,Bowler,Right-hand bat,Left-arm orthodox,27.0,India,2011,False
+1268,Dev Kumar,Cape Town Kings,Wicketkeeper,Left-hand bat,None,34.0,West Indies,2011,False
+1088,Hamza Reddy,Sydney Comets,All-rounder,Right-hand bat,Left-arm fast,27.0,Afghanistan,2020,False
+1179,Rahul Brown,Durban Sharks,Wicketkeeper,Right-hand bat,None,31.0,Sri Lanka,2021,False
+1154,Lucas Silva,Melbourne Rangers,Batter,Left-hand bat,None,35.0,Sri Lanka,2010,False
+1039,Reyansh Ali,Mumbai Falcons,Batter,Right-hand bat,None,30.0,Australia,2026,False
+1304,Samuel Fernando,Manchester Hawks,Batter,Left-hand bat,None,36.0,South Africa,2013,False
+1134,Yusuf Hussain,Melbourne Rangers,Batter,Left-hand bat,None,30.0,England,2023,False
+1090,Vihaan Smith,Sydney Comets,All-rounder,Left-hand bat,Legbreak,39.0,Sri Lanka,2010,False
+1199,Jacob Smith,Durban Sharks,Wicketkeeper,Right-hand bat,None,25.0,Australia,2012,False
+1104,Noah Joshi,Sydney Comets,Batter,Right-hand bat,None,35.0,England,2016,False
+1057,Reyansh Kumar,Chennai Strikers,Bowler,Left-hand bat,Right-arm medium,29.0,West Indies,2020,False
+1249,Rohan Sharma,Cape Town Kings,Batter,Right-hand bat,None,33.0,West Indies,2020,False
+1150,Vihaan Joshi,Melbourne Rangers,Wicketkeeper,Left-hand bat,None,19.0,Afghanistan,2019,False
+1428,Ryan Joshi,Karachi Warriors,Batter,Right-hand bat,None,25.0,Bangladesh,2020,False
+1002,Elias Malhotra,Mumbai Falcons,Batter,Right-hand bat,None,20.0,South Africa,2015,False
+1114,Reyansh Ali,Sydney Comets,All-rounder,Right-hand bat,Left-arm orthodox,26.0,Afghanistan,2014,False
+1298,Daniel Joshi,Manchester Hawks,All-rounder,Right-hand bat,Right-arm medium,20.0,Afghanistan,2015,False
+1245,Leo Clark,Cape Town Kings,All-rounder,Right-hand bat,Left-arm orthodox,18.0,England,2022,False
+1408,Nathan de Villiers,Karachi Warriors,Wicketkeeper,Right-hand bat,None,26.0,England,2012,False
+1212,Aiden Ahmed,London Lions,Batter,Left-hand bat,None,22.0,West Indies,2010,False
+1424,Nathan Hall,Karachi Warriors,Bowler,Left-hand bat,Left-arm fast,24.0,Australia,2011,False
+1357,Vihaan Singh,Delhi Titans,All-rounder,Left-hand bat,Legbreak,18.0,South Africa,2026,False
+1461,Hamza Nair,Colombo Royals,Batter,Right-hand bat,None,18.0,New Zealand,2022,False
+1321,Imran Wilson,Delhi Titans,Batter,Right-hand bat,None,25.0,India,2008,True
+1028,Rizwan Mehta,Mumbai Falcons,Bowler,Right-hand bat,Right-arm medium,36.0,Afghanistan,2023,False
+1118,Daniel Hall,Sydney Comets,All-rounder,Left-hand bat,Offbreak,18.0,Australia,2015,False
+1146,Oliver Wilson,Melbourne Rangers,Bowler,Left-hand bat,Right-arm medium,21.0,South Africa,2020,False
+1164,Samuel Iyer,Durban Sharks,Batter,Right-hand bat,None,36.0,South Africa,2010,False
+1451,Hamza Reddy,Colombo Royals,All-rounder,Right-hand bat,Offbreak,34.0,South Africa,2021,False
+1195,Nathan Joshi,Durban Sharks,Bowler,Right-hand bat,Offbreak,30.0,India,2018,False
+1392,Rizwan Clark,Bengaluru Blazers,Batter,Left-hand bat,None,37.0,New Zealand,2020,False
+1157,Nikhil Iyer,Melbourne Rangers,Batter,Right-hand bat,None,38.0,Bangladesh,2017,False
+1139,Omar Iyer,Melbourne Rangers,Batter,Right-hand bat,None,31.0,Australia,2011,False
+1254,Oliver Fernando,Cape Town Kings,Bowler,Right-hand bat,Right-arm fast,25.0,Bangladesh,2008,False
+1077,Imran Anderson,Chennai Strikers,Bowler,Left-hand bat,Right-arm medium,19.0,South Africa,2021,False
+1263,Vihaan Perera,Cape Town Kings,All-rounder,Right-hand bat,Legbreak,20.0,India,2026,False
+1194,Reyansh Silva,Durban Sharks,Bowler,Left-hand bat,Left-arm orthodox,36.0,New Zealand,2026,False
+1259,Arjun Perera,Cape Town Kings,Wicketkeeper,Right-hand bat,None,34.0,England,2017,False
+1042,Hamza Anderson,Chennai Strikers,Batter,Left-hand bat,None,20.0,India,2022,False
+1026,Kabir Walker,Mumbai Falcons,Batter,Right-hand bat,None,36.0,South Africa,2008,False
+1220,Aiden Clark,London Lions,Bowler,Left-hand bat,Right-arm medium,23.0,,2012,False
+1398,Rizwan Khan,Bengaluru Blazers,All-rounder,Right-hand bat,Right-arm fast,30.0,West Indies,2024,False
+1440,Karan Ahmed,Karachi Warriors,Bowler,Right-hand bat,Right-arm medium,33.0,Bangladesh,2024,False
+1178,Leo Fernando,Durban Sharks,Batter,Right-hand bat,None,35.0,India,2026,False
+1247,Kian Ali,Cape Town Kings,Batter,Left-hand bat,None,29.0,Sri Lanka,2022,False
+1390,Aarav Hussain,Bengaluru Blazers,Bowler,Right-hand bat,Left-arm orthodox,24.0,Pakistan,2010,False
+1038,Farhan Singh,Mumbai Falcons,Wicketkeeper,Right-hand bat,None,34.0,Australia,2013,False
+1053,Nikhil Rahman,Chennai Strikers,All-rounder,Right-hand bat,Left-arm orthodox,25.0,England,2013,False
+1437,Noah Reddy,Karachi Warriors,Batter,Right-hand bat,None,22.0,India,2013,False
+1317,Reyansh Malhotra,Manchester Hawks,All-rounder,Left-hand bat,Legbreak,29.0,Australia,2025,False
+1261,Oliver Ahmed,Cape Town Kings,All-rounder,Left-hand bat,Right-arm medium,22.0,Pakistan,2025,False
+1074,Zayan Kumar,Chennai Strikers,All-rounder,Left-hand bat,Offbreak,38.0,South Africa,2016,False
+1308,Amir Ahmed,Manchester Hawks,All-rounder,Left-hand bat,Right-arm fast,,India,2011,False
+1425,Rohan Walker,Karachi Warriors,Batter,Left-hand bat,None,29.0,New Zealand,2018,False
+1071,Farhan Anderson,Chennai Strikers,All-rounder,Right-hand bat,,35.0,South Africa,2011,False
+1445,Reyansh Walker,Colombo Royals,Batter,Left-hand bat,None,21.0,West Indies,2009,False
+1136,Aarav Rahman,Melbourne Rangers,Bowler,,Left-arm orthodox,,England,2010,False
+1013,Karan Jayawardene,Mumbai Falcons,Batter,Left-hand bat,None,24.0,Bangladesh,2020,False
+1466,Elias Perera,Colombo Royals,Wicketkeeper,Left-hand bat,,33.0,India,2020,False
+1166,Aarav Nair,Durban Sharks,All-rounder,Right-hand bat,Legbreak,22.0,West Indies,2016,False
+1124,Imran Anderson,Melbourne Rangers,All-rounder,Left-hand bat,Right-arm fast,19.0,South Africa,2024,False
+1274,Yusuf Joshi,Cape Town Kings,Bowler,Right-hand bat,Offbreak,21.0,New Zealand,2012,False
+1087,Kai Hussain,Sydney Comets,Wicketkeeper,Left-hand bat,None,29.0,England,2011,False
+1126,Omar Anderson,Melbourne Rangers,Batter,Left-hand bat,None,21.0,India,2015,False
+1182,Zayan Walker,Durban Sharks,Batter,Right-hand bat,None,31.0,West Indies,2025,False
+1127,Rahul Sharma,Melbourne Rangers,All-rounder,Left-hand bat,Right-arm medium,20.0,South Africa,2011,False
+1269,Kai Reddy,Cape Town Kings,Batter,Left-hand bat,None,32.0,,2012,False
+1378,Amir Ali,Bengaluru Blazers,Bowler,Right-hand bat,,31.0,New Zealand,2010,False
+1355,Karan Silva,Delhi Titans,Bowler,Right-hand bat,Right-arm medium,34.0,India,2015,False
+1452,Kian Hussain,Colombo Royals,Bowler,Left-hand bat,Right-arm fast,20.0,India,2015,False
+1285,Nikhil Kumar,Manchester Hawks,Batter,Left-hand bat,None,22.0,South Africa,2009,False
+1463,Lucas Khan,Colombo Royals,Batter,Right-hand bat,None,30.0,Sri Lanka,2010,False
+1221,Yusuf Silva,London Lions,All-rounder,Left-hand bat,Right-arm fast,35.0,Australia,2024,False
+1037,Daniel Malhotra,Mumbai Falcons,All-rounder,Right-hand bat,Right-arm fast,36.0,Bangladesh,2024,False
+1240,Rizwan Hussain,London Lions,Wicketkeeper,Left-hand bat,None,29.0,West Indies,2016,False
+1135,Dev Clark,Melbourne Rangers,Wicketkeeper,Left-hand bat,None,21.0,Bangladesh,2011,False
+1145,Jacob Walker,Melbourne Rangers,Batter,Left-hand bat,None,38.0,New Zealand,2016,False
+1329,Noah Ahmed,Delhi Titans,Bowler,Left-hand bat,Legbreak,35.0,Bangladesh,2009,False
+1043,Ishaan Patel,Chennai Strikers,Bowler,Right-hand bat,Legbreak,34.0,Pakistan,2012,False
+1476,Kabir Hussain,Colombo Royals,Wicketkeeper,Left-hand bat,None,36.0,Afghanistan,2012,False
+1458,Nathan Reddy,Colombo Royals,Bowler,Left-hand bat,Right-arm medium,24.0,Bangladesh,2017,False
+1449,Oliver Rahman,Colombo Royals,Wicketkeeper,Right-hand bat,None,22.0,India,2021,False
+1362,Rahul Wilson,Bengaluru Blazers,Bowler,Left-hand bat,Right-arm medium,23.0,Afghanistan,2020,False
+1382,Amir Iyer,Bengaluru Blazers,Batter,,None,32.0,Sri Lanka,2020,False
+1048,Arjun Patel,Chennai Strikers,Bowler,Left-hand bat,Right-arm medium,26.0,India,2008,False
+1101,Hamza Nair,Sydney Comets,All-rounder,Right-hand bat,Right-arm medium,21.0,South Africa,2018,False
+1281,Hamza Walker,Manchester Hawks,Bowler,Left-hand bat,Legbreak,34.0,West Indies,2025,True
+1475,Noah Singh,Colombo Royals,Wicketkeeper,Right-hand bat,None,36.0,Sri Lanka,2019,False
+1040,Sahil Malhotra,Mumbai Falcons,Batter,Right-hand bat,None,31.0,Afghanistan,2026,False
+1020,Hamza Perera,Mumbai Falcons,Bowler,Right-hand bat,Right-arm fast,22.0,Sri Lanka,2013,False
+1076,Kian Iyer,Chennai Strikers,Batter,Left-hand bat,None,22.0,South Africa,2010,False
+1081,Dev Hall,Sydney Comets,All-rounder,Right-hand bat,Left-arm orthodox,30.0,Afghanistan,2026,True
+1061,Elias Sharma,Chennai Strikers,Batter,Right-hand bat,,29.0,New Zealand,2010,False
+1091,Aarav Silva,Sydney Comets,Bowler,Left-hand bat,Right-arm medium,33.0,Australia,2021,False
+1272,Rizwan Sharma,Cape Town Kings,Bowler,Right-hand bat,Right-arm medium,30.0,West Indies,2022,False
+1122,Samuel Taylor,Melbourne Rangers,All-rounder,Left-hand bat,Left-arm fast,27.0,,2025,False
+1059,Amir Malhotra,Chennai Strikers,Wicketkeeper,Right-hand bat,None,37.0,New Zealand,2019,False
+1394,Manav Patel,Bengaluru Blazers,Wicketkeeper,Right-hand bat,None,28.0,Australia,2015,False
+1300,Ryan Fernando,Manchester Hawks,Wicketkeeper,Left-hand bat,None,23.0,Pakistan,2009,False
+1094,Mason Perera,Sydney Comets,Batter,Right-hand bat,None,26.0,Bangladesh,2015,False
+1412,Aarav Silva,Karachi Warriors,Batter,Right-hand bat,None,32.0,Sri Lanka,2010,False
+1432,Arjun Fernando,Karachi Warriors,Batter,Left-hand bat,None,34.0,Pakistan,2024,False
+1171,Arjun Martin,Durban Sharks,Bowler,Left-hand bat,Right-arm fast,31.0,Australia,2023,False
+1242,Ishaan Patel,Cape Town Kings,Batter,Left-hand bat,None,39.0,Pakistan,2017,False
+1187,Liam Kumar,Durban Sharks,All-rounder,Right-hand bat,Left-arm fast,39.0,Australia,2016,False
+1457,Dev Kumar,Colombo Royals,Wicketkeeper,Right-hand bat,None,22.0,Australia,2013,False
+1080,Elias Martin,Chennai Strikers,Bowler,Right-hand bat,Right-arm medium,30.0,Sri Lanka,2020,False
+1009,Zayan Anderson,Mumbai Falcons,All-rounder,Left-hand bat,Left-arm orthodox,23.0,Sri Lanka,2019,False
+1218,Mason Anderson,London Lions,Bowler,Left-hand bat,Offbreak,32.0,South Africa,2025,False
+1422,Hamza Khan,Karachi Warriors,Batter,Left-hand bat,None,22.0,England,2010,False
+1454,Dev Ahmed,Colombo Royals,Batter,Left-hand bat,None,20.0,Afghanistan,2026,False
+1439,Rohan Kumar,Karachi Warriors,All-rounder,Right-hand bat,Right-arm medium,28.0,New Zealand,2016,False
+1472,Sahil Iyer,Colombo Royals,Batter,Right-hand bat,None,26.0,India,2023,False
+1319,Dev Kumar,Manchester Hawks,Batter,Left-hand bat,None,29.0,New Zealand,2022,False
+1073,Mateo Jayawardene,Chennai Strikers,Bowler,Right-hand bat,Legbreak,33.0,Bangladesh,2016,False
+1222,Aditya Kumar,London Lions,All-rounder,Right-hand bat,Right-arm medium,26.0,Bangladesh,2024,False
+1075,Omar Iyer,Chennai Strikers,Bowler,Left-hand bat,Offbreak,28.0,Sri Lanka,2025,False
+1085,Reyansh Kumar,Sydney Comets,Batter,Right-hand bat,None,18.0,South Africa,2014,False
+1113,Yusuf Joshi,Sydney Comets,Bowler,Right-hand bat,Legbreak,25.0,Pakistan,2017,False
+1435,Reyansh Joshi,Karachi Warriors,Bowler,Left-hand bat,Offbreak,25.0,India,2015,False
+1067,Nikhil Brown,Chennai Strikers,Bowler,Right-hand bat,Offbreak,25.0,Pakistan,2015,False
+1370,Elias Nair,Bengaluru Blazers,Batter,Left-hand bat,None,27.0,Bangladesh,2010,False
+1402,Imran Perera,Karachi Warriors,Bowler,Left-hand bat,Right-arm medium,35.0,India,2022,False
+1323,Jacob Khan,Delhi Titans,Batter,Left-hand bat,None,24.0,Australia,2009,False
+1112,Mason Singh,Sydney Comets,All-rounder,Right-hand bat,Left-arm fast,23.0,India,2021,False
+1341,Kian Sharma,Delhi Titans,All-rounder,Left-hand bat,Offbreak,35.0,Afghanistan,2026,False
+1376,Imran Singh,Bengaluru Blazers,Batter,Right-hand bat,None,32.0,South Africa,2022,False
+1015,Manav Taylor,Mumbai Falcons,Bowler,Left-hand bat,Offbreak,29.0,South Africa,2012,False
+1431,Kabir Walker,Karachi Warriors,All-rounder,Right-hand bat,Right-arm fast,18.0,Pakistan,2014,False
+1381,Nikhil Malhotra,Bengaluru Blazers,Batter,Left-hand bat,None,28.0,New Zealand,2011,False
+1309,Ryan Ali,Manchester Hawks,Bowler,Left-hand bat,Left-arm fast,21.0,,2019,False
+1359,Aiden Ali,Delhi Titans,Batter,Left-hand bat,None,30.0,England,2010,False
+1290,Mason Nair,Manchester Hawks,Bowler,Left-hand bat,Left-arm fast,25.0,Pakistan,2017,False
+1327,Karan Brown,Delhi Titans,Batter,Left-hand bat,None,25.0,Pakistan,2012,False
+1190,Vihaan Iyer,Durban Sharks,Bowler,Left-hand bat,Right-arm medium,37.0,India,2008,False
+1333,Aiden Iyer,Delhi Titans,Bowler,Left-hand bat,Left-arm fast,24.0,Sri Lanka,2010,False
+1349,Rahul Taylor,Delhi Titans,Batter,Right-hand bat,None,18.0,West Indies,2016,False
+1344,Jacob Singh,Delhi Titans,Bowler,Right-hand bat,Offbreak,35.0,Bangladesh,2013,False
+1407,Omar Joshi,Karachi Warriors,Batter,Left-hand bat,None,34.0,Australia,2012,False
+1410,Zayan Ahmed,Karachi Warriors,Batter,Left-hand bat,None,30.0,Bangladesh,2010,False
+1207,Aditya Clark,London Lions,All-rounder,Right-hand bat,Right-arm medium,19.0,South Africa,2022,False
+1068,Kabir Malhotra,Chennai Strikers,All-rounder,Right-hand bat,Left-arm fast,33.0,Afghanistan,2010,False
+1388,Liam Brown,Bengaluru Blazers,Bowler,Left-hand bat,Legbreak,32.0,South Africa,2020,False
+1479,Nikhil Mehta,Colombo Royals,Batter,Right-hand bat,None,28.0,England,2018,False
+1022,Hamza Iyer,Mumbai Falcons,Wicketkeeper,Right-hand bat,None,25.0,Afghanistan,2010,False
+1193,Sameer Lewis,Durban Sharks,Bowler,Left-hand bat,Left-arm fast,20.0,New Zealand,2009,False
+1383,Manav Hussain,Bengaluru Blazers,Bowler,Right-hand bat,Offbreak,29.0,India,2023,False
+1283,Manav Joshi,Manchester Hawks,Wicketkeeper,Right-hand bat,None,37.0,Bangladesh,2016,False
+1416,Elias Mehta,Karachi Warriors,Bowler,Right-hand bat,Right-arm fast,38.0,Pakistan,2013,False
+1369,Dev Nair,Bengaluru Blazers,All-rounder,Left-hand bat,Left-arm fast,26.0,Bangladesh,2012,False
+1213,Sameer Smith,London Lions,Bowler,Right-hand bat,Left-arm orthodox,29.0,Pakistan,2013,False
+1209,Sahil Malhotra,London Lions,Bowler,Left-hand bat,Right-arm medium,20.0,Sri Lanka,2011,False
+1323,Jacob Khan,Delhi Titans,Batter,Left-hand bat,None,24.0,Australia,2009,False
+1480,Kian Walker,Colombo Royals,Batter,Right-hand bat,None,21.0,West Indies,2019,False
+1100,Farhan Smith,Sydney Comets,Bowler,Left-hand bat,Legbreak,35.0,Sri Lanka,2019,False
+1462,Mason Reddy,Colombo Royals,Bowler,Left-hand bat,Legbreak,21.0,England,2011,False
+1129,Mason Anderson,Melbourne Rangers,All-rounder,Right-hand bat,Left-arm orthodox,30.0,South Africa,2024,False
+1426,Zayan Ahmed,Karachi Warriors,All-rounder,Right-hand bat,Left-arm fast,25.0,West Indies,2017,False
+1208,Farhan Clark,London Lions,Wicketkeeper,Right-hand bat,None,29.0,Sri Lanka,2017,False
+1373,Sahil Khan,Bengaluru Blazers,Bowler,Left-hand bat,Offbreak,28.0,Afghanistan,2014,False
+1255,Leo Anderson,Cape Town Kings,Bowler,Right-hand bat,Legbreak,37.0,Australia,2010,False
+1180,Arjun Joshi,Durban Sharks,All-rounder,Left-hand bat,Offbreak,29.0,Australia,2026,False
+1083,Kai Brown,Sydney Comets,Bowler,Left-hand bat,Left-arm fast,30.0,Pakistan,2021,False
+1468,Nikhil Hall,Colombo Royals,All-rounder,Right-hand bat,Right-arm fast,38.0,Pakistan,2023,False
+1102,Imran Kumar,Sydney Comets,Batter,Right-hand bat,None,,South Africa,2023,False
+1097,Zayan Lewis,Sydney Comets,All-rounder,Right-hand bat,Offbreak,34.0,South Africa,2010,False
+1345,Imran Ahmed,Delhi Titans,Wicketkeeper,Right-hand bat,None,34.0,India,2010,False
+1024,Liam Nair,Mumbai Falcons,All-rounder,Left-hand bat,Legbreak,24.0,West Indies,2014,False
+1443,Leo Wilson,Colombo Royals,Batter,Right-hand bat,None,23.0,India,2025,False
+1320,Aiden Patel,Manchester Hawks,All-rounder,Right-hand bat,Left-arm orthodox,38.0,Sri Lanka,2011,False
+1046,Ishaan Jayawardene,Chennai Strikers,Wicketkeeper,Right-hand bat,None,26.0,Australia,2011,False
+1172,Reyansh Jayawardene,Durban Sharks,All-rounder,Right-hand bat,Left-arm orthodox,28.0,Afghanistan,2012,False
+1238,Oliver Joshi,London Lions,Batter,Left-hand bat,None,19.0,Sri Lanka,2016,False
+1385,Kai Fernando,Bengaluru Blazers,Batter,Right-hand bat,None,34.0,Bangladesh,2019,False
+1258,Rahul Ahmed,Cape Town Kings,Batter,Right-hand bat,None,67.0,New Zealand,2024,False
+1017,Aiden Hall,Mumbai Falcons,Bowler,Left-hand bat,Left-arm orthodox,34.0,Pakistan,2025,False
+1305,Ryan Perera,Manchester Hawks,Bowler,Left-hand bat,Offbreak,34.0,Sri Lanka,2010,False
+1372,Ryan Brown,Bengaluru Blazers,Batter,Left-hand bat,None,28.0,Bangladesh,2018,False
+1336,Ethan Silva,Delhi Titans,Batter,Left-hand bat,None,27.0,India,2014,False
+1011,Kai Wilson,Mumbai Falcons,All-rounder,Left-hand bat,Left-arm fast,38.0,West Indies,2015,False
+1055,Ishaan Wilson,Chennai Strikers,Batter,Right-hand bat,None,33.0,South Africa,2014,False
+1119,Karan Walker,Sydney Comets,Wicketkeeper,Right-hand bat,None,39.0,Pakistan,2026,False
+1434,Ethan Fernando,Karachi Warriors,Batter,Right-hand bat,None,35.0,Sri Lanka,2020,False
+1429,Rizwan Ahmed,Karachi Warriors,Batter,Right-hand bat,None,34.0,India,2019,False
+1003,Rahul Mehta,Mumbai Falcons,Bowler,Left-hand bat,Right-arm fast,25.0,Bangladesh,2026,False
+1296,Ishaan Taylor,Manchester Hawks,Bowler,Left-hand bat,Right-arm fast,33.0,Australia,2012,False
+1444,Nathan Iyer,Colombo Royals,All-rounder,Left-hand bat,Offbreak,25.0,New Zealand,2018,False
+1176,Ishaan Brown,Durban Sharks,Bowler,Left-hand bat,Offbreak,28.0,Pakistan,2019,False
+1331,Noah Kumar,Delhi Titans,Batter,Left-hand bat,None,25.0,South Africa,2017,False
+1279,Vihaan Malhotra,Cape Town Kings,Bowler,Right-hand bat,Right-arm fast,28.0,Bangladesh,2024,False
+1364,Kian Rahman,Bengaluru Blazers,Batter,Left-hand bat,None,28.0,Sri Lanka,2011,False
+1418,Liam Malhotra,Karachi Warriors,All-rounder,Left-hand bat,Offbreak,38.0,Pakistan,2015,False
+1275,Leo Kumar,Cape Town Kings,All-rounder,Left-hand bat,Offbreak,29.0,India,2020,False
+1469,Yusuf Malhotra,Colombo Royals,Bowler,Right-hand bat,Legbreak,26.0,New Zealand,2012,False
+1239,Leo Taylor,London Lions,Batter,Left-hand bat,None,32.0,,2018,False
+1198,Liam Patel,Durban Sharks,Batter,Right-hand bat,None,34.0,,2014,False
+1141,Leo Taylor,mumbai falcons,Batter,Right-hand bat,None,25.0,West Indies,2021,False
+1241,Elias Patel,Cape Town Kings,All-rounder,Left-hand bat,Offbreak,37.0,England,2025,True
+1338,Rahul Brown,Delhi Titans,Bowler,Left-hand bat,Left-arm fast,,Bangladesh,2025,False
+1368,Rahul Jayawardene,Bengaluru Blazers,Bowler,Right-hand bat,Right-arm fast,36.0,West Indies,2013,False
+1169,Reyansh Martin,Durban Sharks,Batter,Left-hand bat,None,29.0,West Indies,2026,False
+1177,Yusuf Patel,Durban Sharks,Wicketkeeper,Right-hand bat,None,20.0,Australia,2021,False
+1014,Kai Khan,Mumbai Falcons,All-rounder,Left-hand bat,Offbreak,22.0,South Africa,2025,False
+1156,Leo Reddy,Melbourne Rangers,Bowler,Right-hand bat,Offbreak,33.0,India,2025,False
+1265,Omar Ahmed,Cape Town Kings,All-rounder,Left-hand bat,Legbreak,33.0,South Africa,2020,False
+1384,Nathan de Villiers,Bengaluru Blazers,Batter,Right-hand bat,None,21.0,England,2019,False
+1001,Zayan Iyer,Mumbai Falcons,Bowler,Right-hand bat,Right-arm fast,22.0,Australia,2025,True
+1266,Reyansh Hussain,Cape Town Kings,Batter,Right-hand bat,None,23.0,Bangladesh,2021,False
+1052,Jacob Mehta,Chennai Strikers,Bowler,Right-hand bat,Right-arm fast,39.0,Australia,2019,False
+1031,Ishaan Iyer,Mumbai Falcons,Bowler,Right-hand bat,Right-arm medium,24.0,West Indies,2022,False
+1034,Ethan Silva,Mumbai Falcons,Bowler,Left-hand bat,Left-arm orthodox,19.0,England,2020,False
+1423,Nikhil Ahmed,Karachi Warriors,Bowler,Right-hand bat,Right-arm fast,32.0,Sri Lanka,2014,False
+1251,Oliver Reddy,Cape Town Kings,All-rounder,Right-hand bat,Left-arm orthodox,20.0,,2013,False
+1337,Rohan Rahman,Delhi Titans,Wicketkeeper,Left-hand bat,None,25.0,Afghanistan,2014,False
+1226,Omar de Villiers,London Lions,Batter,Left-hand bat,None,22.0,Bangladesh,2022,False
+1224,Sameer Smith,London Lions,Bowler,Right-hand bat,Left-arm orthodox,30.0,Australia,2019,False
+1019,Liam Anderson,Mumbai Falcons,Batter,Right-hand bat,None,26.0,West Indies,2013,False
+1297,Rahul de Villiers,Manchester Hawks,Batter,Right-hand bat,None,31.0,Bangladesh,2023,False
+1041,Ethan Ali,Chennai Strikers,Bowler,,Right-arm medium,25.0,Pakistan,2020,True
+1056,Jacob Joshi,Chennai Strikers,All-rounder,Right-hand bat,Left-arm orthodox,25.0,India,2014,False
+1012,Lucas Perera,Mumbai Falcons,All-rounder,Right-hand bat,Right-arm fast,28.0,New Zealand,2016,False
+1430,Dev Wilson,Karachi Warriors,Wicketkeeper,Left-hand bat,None,29.0,West Indies,2013,False
+1108,Arjun Khan,Sydney Comets,Bowler,Right-hand bat,Legbreak,36.0,Pakistan,2010,False
